@@ -1,5 +1,86 @@
 [
   {
+    "date_updated": 1796505114,
+    "url": "https://go.vansh.nyc/1Dy",
+    "locations": [
+      "Cary, NC"
+    ],
+    "sponsorship": "Other",
+    "active": false,
+    "company_name": "SAS",
+    "title": "Cybersecurity Compliance and AI Automation Intern",
+    "source": "vanshb03",
+    "id": "7c706d4b-7268-4a9a-8694-75bbeeae5a65",
+    "date_posted": 1795131676,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026",
+      "vanshb03-2027"
+    ]
+  },
+  {
+    "date_updated": 1796505011,
+    "url": "https://go.vansh.nyc/1Te",
+    "locations": [
+      "Niles, IL"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Reyes Coca-Cola Bottling",
+    "title": "Data Science Intern",
+    "source": "vanshb03",
+    "id": "e995a2da-41a1-48d2-9ce9-18ca8bda6ec3",
+    "date_posted": 1796388056,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026"
+    ]
+  },
+  {
+    "date_updated": 1796505011,
+    "url": "https://go.vansh.nyc/1Tf",
+    "locations": [
+      "Irvine, CA"
+    ],
+    "sponsorship": "Does Not Offer Sponsorship",
+    "active": true,
+    "company_name": "Reyes Coca-Cola Bottling",
+    "title": "Data Science Intern",
+    "source": "vanshb03",
+    "id": "2b73542c-f5bc-415d-adb2-fcffe1bdd787",
+    "date_posted": 1796388056,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026"
+    ]
+  },
+  {
+    "date_updated": 1796505011,
+    "url": "https://go.vansh.nyc/1Tg",
+    "locations": [
+      "United States"
+    ],
+    "sponsorship": "Other",
+    "active": true,
+    "company_name": "Chick-fil-A",
+    "title": "Digital Transformation & Technology Software Engineer Intern",
+    "source": "vanshb03",
+    "id": "8084daef-c83e-4c3a-b3d1-b846bd3ae5b9",
+    "date_posted": 1796395134,
+    "company_url": "",
+    "is_visible": true,
+    "season": "Summer",
+    "_sources": [
+      "vanshb03-2026"
+    ]
+  },
+  {
     "date_updated": 1796490406,
     "url": "https://go.vansh.nyc/1Td",
     "locations": [
@@ -11061,7 +11142,7 @@
     "company_name": "Raymond James Financial",
     "id": "1608b956-c070-4a4f-ba60-5c4f0ad87021",
     "title": "Technology Summer Associate Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
@@ -53079,27 +53160,6 @@
     "source": "vanshb03",
     "id": "bea86153-9907-43c5-afce-d4d63988acef",
     "date_posted": 1795128875,
-    "company_url": "",
-    "is_visible": true,
-    "season": "Summer",
-    "_sources": [
-      "vanshb03-2026",
-      "vanshb03-2027"
-    ]
-  },
-  {
-    "date_updated": 1795131814,
-    "url": "https://go.vansh.nyc/1Dy",
-    "locations": [
-      "Cary, NC"
-    ],
-    "sponsorship": "Other",
-    "active": true,
-    "company_name": "SAS",
-    "title": "Cybersecurity Compliance and AI Automation Intern",
-    "source": "vanshb03",
-    "id": "7c706d4b-7268-4a9a-8694-75bbeeae5a65",
-    "date_posted": 1795131676,
     "company_url": "",
     "is_visible": true,
     "season": "Summer",
@@ -103929,7 +103989,7 @@
     "company_name": "Logiqal",
     "id": "18a5b607-afda-4651-8127-866b02920c87",
     "title": "Quantum Error Correction and Architecture Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "N/A"
     ],
@@ -116841,7 +116901,7 @@
     "company_name": "ParetoHealth",
     "id": "150a2f8b-ff3c-4b5e-b0e9-62ac7286a822",
     "title": "Product Manager Intern",
-    "active": true,
+    "active": false,
     "terms": [
       "Summer 2027"
     ],
