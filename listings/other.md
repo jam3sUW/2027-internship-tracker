@@ -25,9 +25,9 @@
 | [DLH Corporation](https://go.vansh.nyc/1ST) | AI & Technology Support Intern | Remote, United States |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://go.vansh.nyc/1Sf) | Digital Transformation & Technology Software Engineer Intern | Atlanta, GA |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Chick-fil-A](https://go.vansh.nyc/1Se) | Digital Transformation and Technology Software Engineer Intern | Atlanta, GA |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
-| [Chick-fil-A](https://go.vansh.nyc/1Tg) | Digital Transformation & Technology Software Engineer Intern | United States |  | 2026-12-04 | 1 | vanshb03-2026 |
-| [Reyes Coca-Cola Bottling](https://go.vansh.nyc/1Te) | Data Science Intern | Niles, IL |  | 2026-12-04 | 1 | vanshb03-2026 |
-| [Reyes Coca-Cola Bottling](https://go.vansh.nyc/1Tf) | Data Science Intern | Irvine, CA |  | 2026-12-04 | 1 | vanshb03-2026 |
+| [Chick-fil-A](https://go.vansh.nyc/1Tg) | Digital Transformation & Technology Software Engineer Intern | United States |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Reyes Coca-Cola Bottling](https://go.vansh.nyc/1Te) | Data Science Intern | Niles, IL |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Reyes Coca-Cola Bottling](https://go.vansh.nyc/1Tf) | Data Science Intern | Irvine, CA |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Air Combat Effectiveness Consulting Group](https://go.vansh.nyc/1T5) | AI Application Developer Intern | Manchester, NH |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Teza Technologies](https://go.vansh.nyc/1SW) | Quantitative Research Intern | Austin, TX |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Rescale](https://go.vansh.nyc/1SH) | Agentic AI Solutions Intern | Remote, United States |  | 2026-12-04 | 1 | vanshb03-2026, vanshb03-2027 |
