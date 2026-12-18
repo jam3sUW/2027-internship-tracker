@@ -1,4 +1,4 @@
-# Quantitative Finance (172)
+# Quantitative Finance (171)
 
 [← back to index](../README.md)
 
@@ -11,7 +11,6 @@
 | [Investment Company Institute](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) | Statistical Research Intern | Washington, DC | Summer 2027 | 2026-12-14 | 4 | simplify-2026 |
 | [Scotiabank](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE | Toronto, ON, Canada | Summer 2027 | 2026-12-14 | 4 | simplify-2026 |
 | [Point72](https://boards.greenhouse.io/point72/jobs/8985097002) | Macro Data Analyst Intern | London, UK | Summer 2027 | 2026-12-14 | 4 | simplify-2026 |
-| [Allianz](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors) | AIM Hedging Analyst Intern | Minneapolis, MN | Summer 2027 | 2026-12-11 | 7 | simplify-2026 |
 | [Galaxy](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) | Risk Intern | NYC | Summer 2027 | 2026-12-11 | 7 | simplify-2026 |
 | [Mackenzie Investments](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Global Macro Research Analyst Intern | Ontario, Canada | Summer 2027 | 2026-12-10 | 8 | simplify-2026 |
 | [Validus Risk Management](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Macro Strategies Intern Co-op | Toronto, ON, Canada | Winter 2027 | 2026-12-08 | 10 | simplify-2026 |

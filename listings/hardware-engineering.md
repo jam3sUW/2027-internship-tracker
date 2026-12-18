@@ -1,9 +1,10 @@
-# Hardware Engineering (863)
+# Hardware Engineering (857)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
+| [Tesla](https://www.tesla.com/careers/search/job/292366) | Software Integration Engineer Intern | Palo Alto, CA | Summer 2027 | 2026-12-18 | 0 | simplify-2026 |
 | [Monarch Quantum](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply) | Technology Track Intern | Boston, MA, San Diego, CA | Summer 2027 | 2026-12-18 | 0 | simplify-2026 |
 | [Nokia](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011) | RFIC Design Intern | New Providence, NJ | Summer 2027 | 2026-12-18 | 0 | simplify-2026 |
 | [Lux Aeterna](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer) | Electrical Engineer Intern | Denver, CO | Summer 2027 | 2026-12-18 | 0 | simplify-2026 |
@@ -167,7 +168,6 @@
 | [Marmon Holdings](https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Norfolk-VA/Fiber-Optics-Engineering-Intern_JR0000047399) | Fiber Optics Engineer Intern | Norfolk, VA | N/A | 2026-12-04 | 14 | simplify-2026 |
 | [Littelfuse](https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129) | Engineering Intern - Industrial Fuses | Champaign, IL | N/A | 2026-12-04 | 14 | simplify-2026 |
 | [Applied Materials](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526) | Systems Engineering Intern - Optics | Santa Clara, CA | Summer 2027 | 2026-12-04 | 14 | simplify-2026 |
-| [Rivian and Volkswagen Group Technologies](https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61/application?embed=true) | Mechanical Lab Engineering Intern | Palo Alto, CA | Summer 2027, Fall 2027 | 2026-12-04 | 14 | simplify-2026 |
 | [KLA](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) | Systems Engineering Intern | Milpitas, CA | N/A | 2026-12-04 | 14 | simplify-2026 |
 | [ASML](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) | Electrical Connectivity Design Engineering Intern - Electronics Development | Wilton, CT | Summer 2027 | 2026-12-04 | 14 | simplify-2026 |
 | [Sunday Robotics](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true) | Robotics Systems Engineer Intern | Redwood City, CA | Spring 2027 | 2026-12-04 | 14 | simplify-2026 |
@@ -210,7 +210,6 @@
 | [Lattice Semiconductor](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602) | Product Engineer Intern | Hillsboro, OR | N/A | 2026-11-30 | 18 | simplify-2026 |
 | [Cadence Design Systems](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/QTM-Intern_R57343) | QTM Intern | San Jose, CA | N/A | 2026-11-30 | 18 | simplify-2026 |
 | [Rambus](https://careers-rambus.icims.com/jobs/23431/job?mobile=true&needsRedirect=false) | System Validation Engineering Intern | San Jose, CA | N/A | 2026-11-30 | 18 | simplify-2026, vanshb03-2026, vanshb03-2027 |
-| [Rockwell Automation](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mequon-Wisconsin-United-States/PMB-Hardware-Engineering-Intern_R26-8346-1) | Hardware Engineer Intern - Power Motion | Mequon, WI, Eden Prairie, MN | N/A | 2026-11-30 | 18 | simplify-2026 |
 | [General Dynamics Mission Systems](https://careers-gdms.icims.com/jobs/82923/job?mobile=true&needsRedirect=false) | Electrical Design Engineer-Hardware Intern | Pittsfield, MA | N/A | 2026-11-28 | 20 | simplify-2026 |
 | [Semtech](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR---Bristol/Test-Engineer-Internship--University-Placement-Year-2027-_REQ3737) | Test Engineer Intern | Bristol, UK | Summer 2027 | 2026-11-27 | 21 | simplify-2026 |
 | [PQShield](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Hardware Engineer Intern - Placement Year | Oxford, UK | Summer 2027 | 2026-11-26 | 22 | simplify-2026 |
@@ -347,9 +346,6 @@
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446722038614) | Firmware Engineering Intern | Toronto, ON, Canada | Summer 2027 | 2026-11-09 | 39 | simplify-2026 |
 | [Keysight Technologies](https://jobs.keysight.com/jobs/55093?icims=1&lang=en-us) | Embedded Software Engineer Intern | Cambridge, MA | N/A | 2026-11-09 | 39 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [X Development](https://x.company/careers/8935406002?gh_jid=8935406002) | Computer Architecture & Emerging Systems Resident | Mountain View, CA | N/A | 2026-11-09 | 39 | simplify-2026 |
-| [CesiumAstro](https://jobs.lever.co/CesiumAstro/8f54cb68-5803-4fbe-93a9-da5873a67435/apply) | Electrical Engineering Intern - Hardware | Melbourne, FL | Summer 2027, Spring 2027 | 2026-11-09 | 39 | simplify-2026 |
-| [CesiumAstro](https://jobs.lever.co/CesiumAstro/fc86b32c-9320-4da0-80ae-18f02bc37316/apply) | Electrical Engineering Intern - FPGA | Melbourne, FL | Summer 2027 | 2026-11-09 | 39 | simplify-2026 |
-| [CesiumAstro](https://jobs.lever.co/CesiumAstro/e3abc815-107d-4206-8a83-dd02932e2361/apply) | Embedded Software Engineer Intern | Melbourne, FL | Summer 2027 | 2026-11-09 | 39 | simplify-2026, vanshb03-2026, vanshb03-2027 |
 | [Lutron Electronics](https://careers.lutron.com/jobs/5653?icims=1&lang=en-us) | Electronics Technician Work Study Intern | Coopersburg, PA | N/A | 2026-11-09 | 39 | simplify-2026 |
 | [Lutron Electronics](https://careers.lutron.com/jobs/5650?icims=1&lang=en-us) | Electronics Technician Work Study Intern | Boston, MA | N/A | 2026-11-09 | 39 | simplify-2026 |
 | [Lutron Electronics](https://careers.lutron.com/jobs/5648?icims=1&lang=en-us) | Electronics Technician Work Study Intern | Austin, TX | N/A | 2026-11-09 | 39 | simplify-2026 |
@@ -615,7 +611,6 @@
 | [Keysight Technologies](https://jobs.keysight.com/jobs/54210?icims=1) | Radio Frequency IC Designer Intern | Santa Rosa, CA | Winter 2026 | 2026-10-01 | 78 | simplify-2026 |
 | [Nordson](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Rhode-Island---East-Providence/Intern--Software-Engineering-_REQ53006) | Software Engineer Intern | East Providence, RI | Winter 2026 | 2026-10-01 | 78 | simplify-2026 |
 | [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1) | Firmware Engineer Intern - MS - Summer 2027 | Santa Clara, CA | Summer 2027 | 2026-10-01 | 78 | simplify-2026 |
-| [Marvell](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/IC-Validation-Engineer-Intern---BS-MS---2027-Co-Op_2603925) | IC Validation Engineer Intern Co-op - BS/MS | Ottawa, ON, Canada | Winter 2026 | 2026-10-01 | 78 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---DRAM-ARCHITECTURE_JR113295) | DRAM Architecture Research Intern | San Jose, CA, Boise, ID | Winter 2026 | 2026-10-01 | 78 | simplify-2026 |
 | [Beta Technologies](https://job-boards.greenhouse.io/summer2027/jobs/4399941009) | Software – Controls & Autonomy Intern | South Burlington, VT | Summer 2027 | 2026-09-30 | 79 | simplify-2026 |
 | [Base Power](https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97/application?embed=true) | Electrical Engineering Intern | Austin, TX, San Carlos, CA | Winter 2026 | 2026-09-30 | 79 | simplify-2026 |
@@ -745,7 +740,6 @@
 | [Skyworks](https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Summer-Intern-IA-52411/1427591700/?ats=successfactors) | Radio Frequency Module Design Intern | Cedar Rapids, IA | Summer 2027 | 2026-09-08 | 101 | simplify-2026 |
 | [Formlabs](https://careers.formlabs.com/job/8186619/apply/?gh_jid=8186619) | Hardware Reliability Intern | Somerville, MA | Summer 2027 | 2026-09-08 | 101 | simplify-2026 |
 | [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017578) | Test or Validation Engineering Intern | Knoxville, TN, Dallas, TX, Phoenix, AZ, Tucson, AZ | Winter 2026 | 2026-09-08 | 101 | simplify-2026 |
-| [Texas Instruments](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017579) | Product Engineering Intern | Knoxville, TN, Dallas, TX, Phoenix, AZ, Tucson, AZ | Winter 2026 | 2026-09-08 | 101 | simplify-2026 |
 | [Vertiv](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279211) | Design Engineering Intern - Summer 2027 | Delaware, OH, Fort Lauderdale, FL, Huntsville, AL | Summer 2027 | 2026-09-08 | 101 | simplify-2026 |
 | [Solidigm](https://jobs.smartrecruiters.com/Solidigm/744000147954459) | Memory Core Design Engineering Intern | Rancho Cordova, CA | Summer 2026 | 2026-09-07 | 102 | simplify-2026 |
 | [Castelion](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) | Embedded Software Engineer Intern | Torrance, CA | Fall 2026 | 2026-09-07 | 102 | simplify-2026, vanshb03-2026, vanshb03-2027 |

@@ -1,10 +1,11 @@
-# Product Management (258)
+# Product Management (256)
 
 [← back to index](../README.md)
 
 | Company | Role | Location | Terms | Date Posted | Days Old | Sources |
 |---|---|---|---|---|---|---|
 | [Rubrik](https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434) | Product Management Intern - MBA | Palo Alto, CA | Summer 2027 | 2026-12-18 | 0 | simplify-2026 |
+| [Salesforce](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product---Program-Management_JR372808) | Product & Program Management Intern | SF, NYC | Summer 2027 | 2026-12-18 | 0 | simplify-2026 |
 | [3M](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) | MBA Product Management Intern - Transportation & Electronics Business Group, TEBG | Maplewood, MN | Summer 2027 | 2026-12-17 | 1 | simplify-2026 |
 | [State Street](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) | Product Intern - Data Intelligence | Boston, MA | Summer 2027 | 2026-12-17 | 1 | simplify-2026 |
 | [Ulteig](https://recruiting2.ultipro.com/ULT1008ULTE/JobBoard/71bc1da6-c7b0-4b37-9f7b-076d7d68c57b/OpportunityDetail?opportunityId=5aa5cd49-3acd-4fe4-9cf5-97ff4c0ea4b9) | Product Management Intern | San Diego, CA, United States | N/A | 2026-12-16 | 2 | simplify-2026 |
@@ -39,7 +40,6 @@
 | [FieldPulse](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | AI Product Manager Intern | Dallas, TX | Summer 2027 | 2026-12-08 | 10 | simplify-2026 |
 | [RAVE Aerospace](https://apply.workable.com/raveaerospace/j/3DB5554B06/apply) | Product Management Intern | Brea, CA | Winter 2027 | 2026-12-08 | 10 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334) | Product Management MBA Intern - Gaming - Content Creation And PC AI | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-08 | 10 | simplify-2026 |
-| [Smartsheet](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673) | Product Management Intern - AI Experiences Team | Bellevue, WA | Summer 2027 | 2026-12-07 | 11 | simplify-2026 |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440) | Product Management MBA Intern | Canada, Santa Clara, CA, United States | Summer 2027 | 2026-12-07 | 11 | simplify-2026 |
 | [Tanium](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Product Management Intern | Durham, NC, Walnut Creek, CA, Bellevue, WA, Addison, TX | Summer 2027 | 2026-12-04 | 14 | simplify-2026 |
 | [Live Nation Entertainment](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/New-York-NY-USA/Product-Management---Festiverse--College-Associate_JR-94753) | Product Management Intern - Festiverse - College Associate | NYC | Summer 2027 | 2026-12-04 | 14 | simplify-2026 |
@@ -133,7 +133,6 @@
 | [Skyworks](https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/?ats=successfactors) | Product Management Intern | United States | N/A | 2026-10-28 | 51 | simplify-2026 |
 | [Dover](https://dover.wd103.myworkdayjobs.com/Dover/job/Keosauqua-Iowa-USA/Product-Management-Intern_JR102326) | Product Management Intern | Keosauqua, IA | N/A | 2026-10-27 | 52 | simplify-2026 |
 | [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838) | NAND Storage Strategic Roadmap Planning Intern | Boise, ID | N/A | 2026-10-27 | 52 | simplify-2026 |
-| [Micron Technology](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941) | CMBU Product Management Intern | San Jose, CA | N/A | 2026-10-27 | 52 | simplify-2026 |
 | [Parallel Systems](https://boards.greenhouse.io/parallel/jobs/5275719007) | Product Management Intern | LA | N/A | 2026-10-26 | 53 | simplify-2026 |
 | [Hive Financial Systems](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274970007) | Product & Program Management Intern | Atlanta, GA | Summer 2027 | 2026-10-26 | 53 | simplify-2026 |
 | [Intercontinental Exchange](https://ice.jibeapply.com/jobs/14065?icims=1) | Product Management Intern | Atlanta, GA | Summer 2027 | 2026-10-23 | 56 | simplify-2026 |
@@ -189,7 +188,6 @@
 | [ByteDance](https://jobs.bytedance.com/en/position/7686394581777631541/detail) | Product Management Project Intern - Global Payment | San Jose, CA | Summer 2027 | 2026-09-22 | 87 | simplify-2026 |
 | [AutoZone](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155427) | Ecommerce Intern | Memphis, TN | Summer 2027 | 2026-09-21 | 88 | simplify-2026 |
 | [Qualcomm](https://qualcomm.eightfold.ai/careers/job/446720741706) | Product Management Intern | Seattle, WA, Louisville, KY, Austin, TX, Irvine, CA, Raleigh, NC, Santa Clara, CA, Bridgewater, NJ, Boxborough, MA, NYC, Chandler, AZ, Boulder, CO, San Diego, CA | Summer 2027 | 2026-09-18 | 91 | simplify-2026 |
-| [General Motors](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538) | Product Management Intern - Digital Product | Austin, TX, Warren, MI | Summer 2027 | 2026-09-18 | 91 | simplify-2026 |
 | [Tradeweb](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301926) | Emerging Markets Internship | NYC | Summer 2027 | 2026-09-17 | 92 | simplify-2026 |
 | [Watts Water](https://wattswater.wd5.myworkdayjobs.com/Intern-External/job/Fort-Worth-TX/Product-Specialist-Intern-2027_10017586) | Product Specialist Intern | Fort Worth, TX | Summer 2027 | 2026-09-17 | 92 | simplify-2026 |
 | [Cheiron](https://jobs.ashbyhq.com/cheiron/e193c411-f175-480e-a341-72e7131e009a/application?embed=true) | Technical Product Management Intern | Los Altos, CA | Winter 2026 | 2026-09-16 | 93 | simplify-2026 |
