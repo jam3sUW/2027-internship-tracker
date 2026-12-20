@@ -1,4 +1,4 @@
-# Other (2137)
+# Other (2141)
 
 [← back to index](../README.md)
 
@@ -8,7 +8,10 @@
 | [Chicago Transit Authority](https://go.vansh.nyc/26o) | Project and Data Analytics Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26n) | Safety Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26m) | Safety Computer Asset/Data Analysis Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [SPX Technologies](https://go.vansh.nyc/26t) | IT Intern | United States |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Indiana Department of Correction](https://go.vansh.nyc/26s) | Governor's Intern, Office of Data and Analytics | United States |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Chicago Transit Authority](https://go.vansh.nyc/26l) | Transit Data Analyst Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
+| [Chicago Transit Authority](https://go.vansh.nyc/26r) | Transportation Planning Analytics Intern | Chicago, IL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Spectrum Brands](https://go.vansh.nyc/26k) | AI & Automation Development Intern | United States |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Disney](https://go.vansh.nyc/25T) | Site Reliability Engineering Intern | Orlando, FL |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
 | [Revolution Medicines](https://go.vansh.nyc/25R) | R&D Information Operations Intern, Research Informatics | Redwood City, CA |  | 2026-12-19 | 1 | vanshb03-2026, vanshb03-2027 |
@@ -1408,6 +1411,7 @@
 | [AeroVect](https://go.vansh.nyc/18I) | Autonomy Intern | San Francisco, CA |  | 2026-11-01 | 49 | vanshb03-2026, vanshb03-2027 |
 | [Everest](https://go.vansh.nyc/18M) | Technology Intern | Warren, NJ |  | 2026-11-01 | 49 | vanshb03-2026, vanshb03-2027 |
 | [Mach9](https://go.vansh.nyc/18R) | Perception Intern | San Francisco, CA |  | 2026-11-01 | 49 | vanshb03-2026, vanshb03-2027 |
+| [NVIDIA](https://go.vansh.nyc/12g) | Software Engineering Intern | Santa Clara, CA |  | 2026-10-31 | 50 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/12j) | Deep Learning Intern | Santa Clara, CA |  | 2026-10-31 | 50 | vanshb03-2026, vanshb03-2027 |
 | [1st Source](https://go.vansh.nyc/192) | Information Security Intern | South Bend, IN |  | 2026-10-31 | 50 | vanshb03-2026, vanshb03-2027 |
 | [NVIDIA](https://go.vansh.nyc/12a) | Enterprise Platform Technical Marketing Engineer Intern | Santa Clara, CA |  | 2026-10-31 | 50 | vanshb03-2026, vanshb03-2027 |
